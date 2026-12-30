@@ -1,3 +1,4 @@
 A=10
 B=20
-print("Addition= ",(A+B))
+sum=A+B
+print("Addition= ",sum)
